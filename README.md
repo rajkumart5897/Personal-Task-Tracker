@@ -9,7 +9,6 @@
 </p>
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
-![Flask](https://img.shields.io/badge/flask-black.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
 A small, self-hosted, multi-user task tracker. Flask backend, SQLite storage, vanilla JavaScript frontend — no build step, no ORM, no frontend framework.
