@@ -1,114 +1,96 @@
-# Personal Task Tracker
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-</p>
-
-![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-A small, self-hosted, multi-user task tracker. Flask backend, SQLite storage, vanilla JavaScript frontend — no build step, no ORM, no frontend framework.
-
-## Screenshots
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/login.png" alt="Login page" /></td>
-    <td width="50%"><img src="docs/screenshots/home.png" alt="Dashboard" /></td>
+<div style="background:#0a1121;color:#ced9ee;font:16px/1.6 Arial,sans-serif;width:100%;margin:0"><div style="position: relative; overflow: hidden;  padding: clamp(20px, 5vw, 48px); background: linear-gradient(120deg, rgb(19, 27, 57), rgb(57, 51, 113)); color: white;"><svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 900 320" preserveAspectRatio="xMaxYMid slice" style="position:absolute;inset:0;opacity:.85"><defs><radialGradient id="glow"><stop stop-color="#f5b7ba"></stop><stop offset="1" stop-color="#b592ff" stop-opacity="0"></stop></radialGradient></defs><circle cx="798" cy="95" r="190" fill="url(#glow)"></circle><circle cx="798" cy="95" r="48" fill="#ffe1c3"></circle><path d="M0 312L520 240 675 160 712 185 770 127 821 164 900 106V320H0" fill="#64599a"></path><path d="M0 300L495 248 650 212 755 246 900 147V320H0" fill="#363668"></path><path d="M0 315L560 270 690 305 900 215V320H0" fill="#151d40"></path></svg><h1 id="personal-task-tracker" style="position: relative; font: bold clamp(32px, 5vw, 50px) / 1.1 Arial; letter-spacing: -1.8px; margin: 0px; color: white;">Personal Task Tracker</h1><div style="position:relative;display:flex;flex-wrap:wrap;gap:6px;margin:18px 0"><span style="display:inline-block;background:#262f55;color:white;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">HTML5</span> <span style="display:inline-block;background:#262f55;color:white;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">CSS3</span> <span style="display:inline-block;background:#262f55;color:white;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">Vanilla JS</span> <span style="display:inline-block;background:#262f55;color:white;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">Python</span> <span style="display:inline-block;background:#262f55;color:white;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">Flask</span> <span style="display:inline-block;background:#95f2d5;color:#12263c;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">Python 3.10+</span> <span style="display:inline-block;background:#95f2d5;color:#12263c;border:1px solid #ffffff38;padding:3px 9px;font:bold 13px/1.6 Arial">MIT</span></div><p style="position: relative; max-width: 570px; margin: 0px; font-size: 18px; color: rgb(237, 241, 255); text-shadow: rgb(21, 35, 68) 0px 1px 4px;">A small, self-hosted, multi-user task tracker. Flask backend, SQLite storage, vanilla JavaScript frontend — no build step, no ORM, no frontend framework.</p></div><div style="padding:0 clamp(10px,2vw,22px) 1px;max-width:960px;margin:auto"><div style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 19px 6px; font-size: 15px; font-weight: bold;"><a style="color:#a8caff;text-decoration:none" href="#screenshots">Screenshots</a> <a style="color:#a8caff;text-decoration:none" href="#quick-start">Quick start</a> <a style="color:#a8caff;text-decoration:none" href="#features">Features</a> <a style="color:#a8caff;text-decoration:none" href="#api">API</a> <a style="color:#a8caff;text-decoration:none" href="#project-structure">Project structure</a> <a style="color:#a8caff;text-decoration:none" href="#license">License</a> </div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="screenshots" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Screenshots</h2><table style="width: 100%; border-collapse: collapse; font-size: 15px;">
+  <tbody><tr>
+    <td width="50%" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><a href="docs/screenshots/login.png"><img src="docs/screenshots/login.png" alt="Login page" style="width: 100%; display: block; "></a></td>
+    <td width="50%" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" alt="Dashboard" style="width: 100%; display: block; "></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>Login</sub></td>
-    <td align="center"><sub>Dashboard</sub></td>
+    <td align="center" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><sub>Login</sub></td>
+    <td align="center" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><sub>Dashboard</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/account_creation.png" alt="Account Creation" /></td>
-    <td width="50%"><img src="docs/screenshots/settings.png" alt="Settings page" /></td>
+    <td width="50%" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><a href="docs/screenshots/account_creation.png"><img src="docs/screenshots/account_creation.png" alt="Account Creation" style="width: 100%; display: block; "></a></td>
+    <td width="50%" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><a href="docs/screenshots/settings.png"><img src="docs/screenshots/settings.png" alt="Settings page" style="width: 100%; display: block; "></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>New task</sub></td>
-    <td align="center"><sub>Settings</sub></td>
+    <td align="center" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><sub>New task</sub></td>
+    <td align="center" style="padding: 5px; text-align: center; color: rgb(198, 214, 249);"><sub>Settings</sub></td>
   </tr>
-</table>
-
-## What this is (and isn't)
-
-This is a **local, single-machine task manager**, built to practice full-stack fundamentals with real attention to backend security — not a hosted product. It's meant to run on your own machine or a trusted private server, for you and anyone else you register an account for.
-
-It is **not** rate-limited against brute-force login attempts, **not** built for public internet exposure without additional hardening, and **not** using an ORM or migrations system — schema changes are handled by a simple one-time migration path in `init_db()`.
-
-## Highlights
-
-- Per-account task isolation — every query is scoped to the logged-in user's ID, verified at the database layer
-- Passwords stored only as salted hashes (Werkzeug's `generate_password_hash`, PBKDF2 by default) — never logged, never persisted in plaintext
-- CSRF tokens on every state-changing request, compared with `secrets.compare_digest` to avoid timing attacks
-- Task content is escaped before it's injected into the DOM — no stored XSS via task titles/descriptions
-- CSP, `X-Content-Type-Options`, and `Referrer-Policy` headers set on every response
-- JSON import/export, validated through the same path as manual task creation — no "trusted" shortcut for imports
-
-## Quick start
-
-```bash
-python3 -m pip install flask
-python3 app.py
-```
-
-Open `http://127.0.0.1:5000`. A `database.db` file is created automatically on first run.
-
-For sessions that survive a server restart, set a secret key first:
-
-```bash
-export TASK_MANAGER_SECRET_KEY="replace-with-a-long-random-value"
-python3 app.py
-```
-
-## Features
-
-- Create, edit, and delete tasks with a title and optional description
-- Set status to `Todo`, `In Progress`, or `Done`
-- Register, log in, log out — locally stored password hashes only
-- Change password from Settings
-- Export all tasks as `tasks.json`, import from a JSON file (capped at 1,000 tasks per import)
-
-## API
-
-| Method | Path | Purpose |
-|---|---|---|
-| `GET` | `/api/tasks` | List the logged-in user's tasks |
-| `POST` | `/api/tasks` | Create a task |
-| `PUT` | `/api/tasks/<id>` | Update one of the user's tasks |
-| `DELETE` | `/api/tasks/<id>` | Delete one of the user's tasks |
-| `GET` | `/api/tasks/export` | Download tasks as `tasks.json` |
-| `POST` | `/api/tasks/import` | Import tasks from a JSON upload |
-
-`title`, `description`, and (on update) a valid `status` are required in the request body. All state-changing requests need the CSRF token issued to the session — sent as `X-CSRF-Token` for API calls, or as a hidden form field for HTML forms.
-
-## Project structure
-
-```
-.
+</tbody></table></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="what-this-is-and-isnt" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>What this is (and isn't)</h2><p style="margin: 12px 0px;">This is a <strong>local, single-machine task manager</strong>, built to practice full-stack fundamentals with real attention to backend security — not a hosted product. It's meant to run on your own machine or a trusted private server, for you and anyone else you register an account for.</p><p style="margin: 12px 0px;">It is <strong>not</strong> rate-limited against brute-force login attempts, <strong>not</strong> built for public internet exposure without additional hardening, and <strong>not</strong> using an ORM or migrations system — schema changes are handled by a simple one-time migration path in <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">init_db()</code>.</p></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="highlights" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Highlights</h2><ul style="padding-left: 20px; margin: 0px;">
+<li style="margin: 9px 0px; padding-left: 4px;">Per-account task isolation — every query is scoped to the logged-in user's ID, verified at the database layer</li>
+<li style="margin: 9px 0px; padding-left: 4px;">Passwords stored only as salted hashes (Werkzeug's <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">generate_password_hash</code>, PBKDF2 by default) — never logged, never persisted in plaintext</li>
+<li style="margin: 9px 0px; padding-left: 4px;">CSRF tokens on every state-changing request, compared with <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">secrets.compare_digest</code> to avoid timing attacks</li>
+<li style="margin: 9px 0px; padding-left: 4px;">Task content is escaped before it's injected into the DOM — no stored XSS via task titles/descriptions</li>
+<li style="margin: 9px 0px; padding-left: 4px;">CSP, <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">X-Content-Type-Options</code>, and <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">Referrer-Policy</code> headers set on every response</li>
+<li style="margin: 9px 0px; padding-left: 4px;">JSON import/export, validated through the same path as manual task creation — no "trusted" shortcut for imports</li>
+</ul></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="quick-start" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Quick start</h2><pre class="bash" style="padding: 18px; background: rgb(9, 16, 34); overflow: auto;  line-height: 1.6;"><code style="font-size: 14px; color: rgb(164, 239, 216);">python3 -m pip install flask
+python3 app.py</code></pre><p style="margin: 12px 0px;">Open <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">http://127.0.0.1:5000</code>. A <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">database.db</code> file is created automatically on first run.</p><p style="margin: 12px 0px;">For sessions that survive a server restart, set a secret key first:</p><pre class="bash" style="padding: 18px; background: rgb(9, 16, 34); overflow: auto;  line-height: 1.6;"><code style="font-size: 14px; color: rgb(164, 239, 216);">export TASK_MANAGER_SECRET_KEY="replace-with-a-long-random-value"
+python3 app.py</code></pre></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="features" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Features</h2><ul style="padding-left: 20px; margin: 0px;">
+<li style="margin: 9px 0px; padding-left: 4px;">Create, edit, and delete tasks with a title and optional description</li>
+<li style="margin: 9px 0px; padding-left: 4px;">Set status to <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">Todo</code>, <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">In Progress</code>, or <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">Done</code></li>
+<li style="margin: 9px 0px; padding-left: 4px;">Register, log in, log out — locally stored password hashes only</li>
+<li style="margin: 9px 0px; padding-left: 4px;">Change password from Settings</li>
+<li style="margin: 9px 0px; padding-left: 4px;">Export all tasks as <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">tasks.json</code>, import from a JSON file (capped at 1,000 tasks per import)</li>
+</ul></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="api" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>API</h2><table style="width: 100%; border-collapse: collapse; font-size: 15px;">
+<thead>
+<tr class="header">
+<th style="text-align: left; background: rgb(36, 49, 75); padding: 12px; color: rgb(236, 243, 255);">Method</th>
+<th style="text-align: left; background: rgb(36, 49, 75); padding: 12px; color: rgb(236, 243, 255);">Path</th>
+<th style="text-align: left; background: rgb(36, 49, 75); padding: 12px; color: rgb(236, 243, 255);">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(130, 239, 208); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">GET</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/api/tasks</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;">List the logged-in user's tasks</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(181, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">POST</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/api/tasks</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;">Create a task</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(255, 213, 157); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">PUT</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/api/tasks/&lt;id&gt;</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;">Update one of the user's tasks</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(255, 151, 127); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">DELETE</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/api/tasks/&lt;id&gt;</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;">Delete one of the user's tasks</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(130, 239, 208); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">GET</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/api/tasks/export</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;">Download tasks as <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">tasks.json</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(181, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">POST</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/api/tasks/import</code></td>
+<td style="text-align: left; border-bottom: 1px solid rgb(52, 65, 90); padding: 11px 8px;">Import tasks from a JSON upload</td>
+</tr>
+</tbody>
+</table><p style="margin: 12px 0px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">title</code>, <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">description</code>, and (on update) a valid <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">status</code> are required in the request body. All state-changing requests need the CSRF token issued to the session — sent as <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">X-CSRF-Token</code> for API calls, or as a hidden form field for HTML forms.</p></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="project-structure" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Project structure</h2><pre style="padding: 18px; background: rgb(9, 16, 34); overflow: auto;  line-height: 1.6;"><code style="font-size: 14px; color: rgb(164, 239, 216);">.
 ├── app.py                 # Flask app, auth, CSRF, and the task API
 ├── database.db            # SQLite data, created at runtime
 ├── templates/              # Jinja templates (auth pages, dashboard, settings, legal)
 └── static/
     ├── app.js              # Fetch calls + DOM rendering
-    └── style.css
-```
-
-## Known limitations
-
-- No login rate limiting — repeated password guesses against `/login` aren't throttled
-- Minor timing difference between "no such account" and "wrong password" responses on login
-- `SESSION_COOKIE_SECURE` isn't set — fine over local HTTP, would need adding before running behind HTTPS
-- No automated test suite yet — verification is currently manual (see below)
-
-## Manual verification checklist
-
-Since there's no automated test suite: registration/login/logout, cross-account task isolation, full CRUD, invalid-status handling, password change, and import/export should all be re-checked by hand after backend changes.
-
-## License
-
-MIT
+    └── style.css</code></pre></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="known-limitations" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#ffc18d"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Known limitations</h2><ul style="padding-left: 20px; margin: 0px;">
+<li style="margin: 9px 0px; padding-left: 4px;">No login rate limiting — repeated password guesses against <code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">/login</code> aren't throttled</li>
+<li style="margin: 9px 0px; padding-left: 4px;">Minor timing difference between "no such account" and "wrong password" responses on login</li>
+<li style="margin: 9px 0px; padding-left: 4px;"><code style="color: rgb(182, 202, 255); background: rgb(34, 47, 75);  padding: 2px 5px; font-size: 14px;">SESSION_COOKIE_SECURE</code> isn't set — fine over local HTTP, would need adding before running behind HTTPS</li>
+<li style="margin: 9px 0px; padding-left: 4px;">No automated test suite yet — verification is currently manual (see below)</li>
+</ul></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="manual-verification-checklist" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>Manual verification checklist</h2><p style="margin: 12px 0px;">Since there's no automated test suite: registration/login/logout, cross-account task isolation, full CRUD, invalid-status handling, password change, and import/export should all be re-checked by hand after backend changes.</p></div>
+<div style="padding: clamp(16px, 3vw, 32px); background: rgb(20, 30, 50); border: 1px solid rgb(39, 52, 77);  margin-bottom: 16px; overflow: auto;"><h2 id="license" style="color: rgb(242, 245, 255); letter-spacing: -0.6px; font-size: 26px; margin: 0px 0px 16px; line-height: 1.25;"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-right:12px"><rect x="1" y="1" width="22" height="22" fill="#8ce7d0"></rect><path d="M6 12l4 4 8-9" stroke="#142039" fill="none" stroke-width="2.5"></path></svg>License</h2><p style="margin: 12px 0px;">MIT</p></div>
+</div>
+</div>
