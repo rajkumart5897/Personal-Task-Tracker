@@ -1,6 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="72" viewBox="0 0 960 72" font-family="Arial, sans-serif">
-<rect width="960" height="72" fill="#141e32"/>
-<rect x="22" y="20" width="32" height="32" fill="#8ce7d0"/>
-<path d="M30 36l6 6 11-13" stroke="#142039" stroke-width="3" fill="none"/>
-<text x="72" y="47" font-size="32" font-weight="bold" fill="#f2f5ff">What this is (and isn&#x27;t)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 960 333">
+<rect width="100%" height="100%" fill="#141e32"/>
+<foreignObject width="100%" height="100%">
+<div xmlns="http://www.w3.org/1999/xhtml"><style>*{box-sizing:border-box}
+article{font:20px/1.5 Arial,sans-serif;color:#dbe4f6;padding:30px 36px 12px;overflow-wrap:anywhere}
+h2{display:flex;gap:16px;align-items:center;font-size:31px;line-height:1.14;letter-spacing:-.6px;margin:0 0 22px;color:#fff}
+h2 svg{flex:none}
+p{margin:14px 0}strong{color:white}
+ul{list-style:none;display:grid;gap:10px;padding:0;margin:0}
+li{background:#1c2943;border-left:3px solid #85e4cf;padding:12px 18px}
+.highlights ul{grid-template-columns:1fr 1fr}
+.known-limitations li{border-color:#ffba86;background:#302936}
+code{color:#c1cbff;font: .93em monospace}
+pre{white-space:pre-wrap;word-break:break-all;padding:18px;margin:14px 0;background:#091120;border-left:3px solid #88decf;line-height:1.5}
+pre code{color:#98ebd5}
+.project-structure pre{font-size:17px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:19px}
+th,td{padding:11px 14px;border-bottom:1px solid #344460}
+th{background:#263657;color:#fff}
+tr:nth-child(even){background:#1a263f}
+td:first-child code{color:#8ce7d0;font-weight:bold}
+tr:nth-child(2) td:first-child code,tr:nth-child(6) td:first-child code{color:#b3bcff}
+tr:nth-child(3) td:first-child code{color:#ffd497}
+tr:nth-child(4) td:first-child code{color:#ffa499}
+.license{display:flex;align-items:center;justify-content:space-between}
+.license h2,.license p{margin:0}.license p{color:#8ce7d0;font-weight:bold}
+.intro{padding-top:9px}.intro p{margin-bottom:0}
+.screenshots h2{margin:0}
+</style>
+<article xmlns="http://www.w3.org/1999/xhtml" class="what-this-is-and-isnt" style="width:960px"><h2><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="22 20 32 32"><rect x="22" y="20" width="32" height="32" fill="#8ce7d0"/><path transform="translate(26 24)" d="M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20 M10 11h2v6m-2 0h4M12 7v.5" stroke="#142039" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>What this is (and isn't)</h2><p>This is a <strong>local, single-machine task manager</strong>, built to practice full-stack fundamentals with real attention to backend security — not a hosted product. It's meant to run on your own machine or a trusted private server, for you and anyone else you register an account for.</p>
+<p>It is <strong>not</strong> rate-limited against brute-force login attempts, <strong>not</strong> built for public internet exposure without additional hardening, and <strong>not</strong> using an ORM or migrations system — schema changes are handled by a simple one-time migration path in <code>init_db()</code>.</p>
+</article></div>
+</foreignObject>
 </svg>
