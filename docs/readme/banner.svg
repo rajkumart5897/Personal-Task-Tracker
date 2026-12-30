@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" font-family="Arial, sans-serif">
+<defs>
+  <linearGradient id="sky"><stop stop-color="#131b39"/><stop offset="1" stop-color="#393371"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#f5b7ba"/><stop offset="1" stop-color="#b592ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="960" height="252" fill="url(#sky)"/>
+<circle cx="834" cy="84" r="188" fill="url(#glow)"/>
+<circle cx="834" cy="84" r="46" fill="#ffe1c3"/>
+<path d="M0 246L546 207 717 119 752 149 805 110 871 149 960 90V252H0Z" fill="#64599a"/>
+<path d="M0 250L550 200 691 168 792 212 960 131V252H0Z" fill="#363668"/>
+<path d="M0 244L604 213 763 246 960 176V252H0Z" fill="#151d40"/>
+<text x="40" y="101" font-size="59" font-weight="bold" letter-spacing="-2" fill="white">Personal Task Tracker</text>
+<g transform="translate(40 134)">
+  <rect width="85" height="38" fill="#262f55" stroke="#617092"/>
+  <text x="42.5" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="white">HTML5</text>
+</g>
+<g transform="translate(133 134)">
+  <rect width="76" height="38" fill="#262f55" stroke="#617092"/>
+  <text x="38.0" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="white">CSS3</text>
+</g>
+<g transform="translate(217 134)">
+  <rect width="112" height="38" fill="#262f55" stroke="#617092"/>
+  <text x="56.0" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="white">Vanilla JS</text>
+</g>
+<g transform="translate(337 134)">
+  <rect width="87" height="38" fill="#262f55" stroke="#617092"/>
+  <text x="43.5" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="white">Python</text>
+</g>
+<g transform="translate(432 134)">
+  <rect width="72" height="38" fill="#262f55" stroke="#617092"/>
+  <text x="36.0" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="white">Flask</text>
+</g>
+<g transform="translate(512 134)">
+  <rect width="137" height="38" fill="#95f2d5" stroke="#617092"/>
+  <text x="68.5" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="#12263c">Python 3.10+</text>
+</g>
+<g transform="translate(657 134)">
+  <rect width="60" height="38" fill="#95f2d5" stroke="#617092"/>
+  <text x="30.0" y="25" text-anchor="middle" font-size="17" font-weight="bold" fill="#12263c">MIT</text>
+</g>
+</svg>
