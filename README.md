@@ -1,6 +1,7 @@
-<img src="docs/readme/banner.svg" width="100%" alt="Personal Task Tracker">
-
-<p align="center">
+<table>
+<tr>
+<td align="center" width="100%">
+  <img src="docs/readme/banner.svg" width="100%" alt="Personal Task Tracker"><br>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-1C2840?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1C2840?style=for-the-badge&amp;logo=css&amp;logoColor=1572B6"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="Vanilla JS" src="https://img.shields.io/badge/Vanilla_JS-1C2840?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E"></a>
@@ -8,21 +9,20 @@
   <a href="https://flask.palletsprojects.com/"><img alt="Flask" src="https://img.shields.io/badge/Flask-1C2840?style=for-the-badge&amp;logo=flask&amp;logoColor=FFFFFF"></a>
   <a href="https://sqlite.org/docs.html"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-1C2840?style=for-the-badge&amp;logo=sqlite&amp;logoColor=68C5F0"></a>
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/MIT-1C2840?style=for-the-badge"></a>
-</p>
-
+  <br>
 <picture>
   <source media="(max-width: 680px)" srcset="docs/readme/intro-mobile.svg">
   <img width="100%" src="docs/readme/intro.svg" alt="A small, self-hosted, multi-user task tracker. Flask backend, SQLite storage, vanilla JavaScript frontend — no build step, no ORM, no frontend framework.">
-</picture>
-
-<p align="center">
+</picture><br>
   <a href="#screenshots"><img src="docs/readme/nav-screenshots.svg" alt="Screenshots"></a>
   <a href="#quick-start"><img src="docs/readme/nav-quick-start.svg" alt="Quick start"></a>
   <a href="#features"><img src="docs/readme/nav-features.svg" alt="Features"></a>
   <a href="#api"><img src="docs/readme/nav-api.svg" alt="API"></a>
   <a href="#project-structure"><img src="docs/readme/nav-project-structure.svg" alt="Project structure"></a>
   <a href="#license"><img src="docs/readme/nav-license.svg" alt="License"></a>
-</p>
+</td>
+</tr>
+</table>
 
 <a name="screenshots"></a>
 
